@@ -2,7 +2,7 @@
 
 Hand-over between Claude sessions. Read this first, keep it current (see CLAUDE.md, "Session handoff").
 
-_Last update: 2026-11-19, version 0.41.0 (branch `claude/ecstatic-johnson-z7k985`, PR MaKaFlo/WebCraft#1 open). Tag pushes are refused by this session's git proxy: the owner makes tags/releases (v0.23.0 not yet tagged)._
+_Last update: 2026-12-03, version 0.41.1 (branch `claude/ecstatic-johnson-z7k985`, PR MaKaFlo/WebCraft#1 open). Tag pushes are refused by this session's git proxy: the owner makes tags/releases (v0.23.0 not yet tagged)._
 
 ## Current state
 
@@ -10,6 +10,10 @@ _Last update: 2026-11-19, version 0.41.0 (branch `claude/ecstatic-johnson-z7k985
 - Built-in textures: **Faithful 32x** (blocks, items, chests, armor, mobs, GUI buttons, pixel font), PPCE for cow,
   mooshroom, pig, rabbit, magma cube (newer layout in Faithful). License: `LICENSE-Faithful.txt`, credit in README.
 - Every mob has a textured model now (the block figures in `mobs.js` are only a fallback for packs without pictures).
+- 0.41.1: invisible players are not drawn in the browser any more (entity JSON `iv`, `entities.js` hides the group,
+  hitbox stays). Tested headless with a bot and the owner's Helden plugin (Tarnumhang).
+- Side job 2026-12-03 (not in this repo): owner's own Paper plugin "Helden" (lives, secret chat, hero ability items).
+  Sources only in /home/user/helden (container, may be gone) and in the zips delivered to the owner.
 - 0.41.0 (owner's wish): account rename, `/webcraft name <neu>` and `/webcraft account rename` (`WcRenames`, keeps the
   UUID). Tested on Paper with bots (items/password/UUID kept, old name blocked, 7-day wait, admin rename back, taken
   and unknown names refused). Fabric compiled only. Admin web page has no rename button yet.

@@ -847,6 +847,8 @@ export class Entities {
     const all = this.self ? [...this.map.values(), this.self] : this.map.values();
     for (const e of all) {
       e.update(dt);
+      // Invisible players are not drawn at all (they can still be hit)
+      if (e !== this.self) e.group.visible = !e.target?.iv;
       if (this.talking) this.talkIcon(e, this.talking(e.target?.i));
       e.lightT = (e.lightT ?? 0) - dt;
       if (e.lightT <= 0) { e.lightT = 0.3 + Math.random() * 0.1; this.light(e); }

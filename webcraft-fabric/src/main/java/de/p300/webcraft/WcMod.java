@@ -1282,6 +1282,8 @@ public final class WcMod implements ModInitializer, WcHost {
         AABB bb = e.getBoundingBox();
         o.addProperty("w", round(bb.getXsize()));
         o.addProperty("h", round(bb.getYsize()));
+        // Invisible player: the browser draws nothing (no body, armor or items), the hitbox stays
+        if (e instanceof Player ip && ip.isInvisible()) o.addProperty("iv", true);
         if (e instanceof ItemEntity item) {
             o.addProperty("k", WcItems.key(item.getItem()));
             return o;

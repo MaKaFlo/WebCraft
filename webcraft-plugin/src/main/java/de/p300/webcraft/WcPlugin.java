@@ -1230,6 +1230,8 @@ public final class WcPlugin extends JavaPlugin implements WcHost {
         BoundingBox bb = e.getBoundingBox();
         o.addProperty("w", round(bb.getWidthX()));
         o.addProperty("h", round(bb.getHeight()));
+        // Invisible player: the browser draws nothing (no body, armor or items), the hitbox stays
+        if (e instanceof Player ip && ip.isInvisible()) o.addProperty("iv", true);
         if (e instanceof Item item) {
             o.addProperty("k", item.getItemStack().getType().getKey().getKey());
             return o;
