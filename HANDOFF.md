@@ -11,9 +11,7 @@ _Last update: 2026-12-03, version 0.41.1 (branch `claude/ecstatic-johnson-z7k985
   mooshroom, pig, rabbit, magma cube (newer layout in Faithful). License: `LICENSE-Faithful.txt`, credit in README.
 - Every mob has a textured model now (the block figures in `mobs.js` are only a fallback for packs without pictures).
 - 0.41.1: invisible players are not drawn in the browser any more (entity JSON `iv`, `entities.js` hides the group,
-  hitbox stays). Tested headless with a bot and the owner's Helden plugin (Tarnumhang).
-- Side job 2026-12-03 (not in this repo): owner's own Paper plugin "Helden" (lives, secret chat, hero ability items).
-  Sources only in /home/user/helden (container, may be gone) and in the zips delivered to the owner.
+  hitbox stays). Tested headless with a bot and an invisibility effect.
 - 0.41.0 (owner's wish): account rename, `/webcraft name <neu>` and `/webcraft account rename` (`WcRenames`, keeps the
   UUID). Tested on Paper with bots (items/password/UUID kept, old name blocked, 7-day wait, admin rename back, taken
   and unknown names refused). Fabric compiled only. Admin web page has no rename button yet.
